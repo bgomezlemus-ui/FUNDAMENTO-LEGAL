@@ -6,6 +6,7 @@ Fecha de consulta: 29-12-2026, 02:40 UTC. Todas las descargas son de diputados.g
 |---|---|---|---|
 | LFT.pdf | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf | 14-05-2026 | 457 |
 | CPEUM.pdf | https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf | 07-10-2026 | 416 |
+| LFTSE.pdf | https://www.diputados.gob.mx/LeyesBiblio/pdf/LFTSE.pdf | 15-01-2026 | — |
 | lft.htm | https://www.diputados.gob.mx/LeyesBiblio/ref/lft.htm | 14 de mayo de 2026 | — |
 
 **Comparación:** la «Última Reforma DOF» del PDF de la LFT (14-05-2026) coincide con la de la página de referencia.

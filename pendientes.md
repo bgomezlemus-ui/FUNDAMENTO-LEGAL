@@ -1,13 +1,11 @@
 # Pendientes y puntos NO VERIFICADOS
 
-## Falta el guion (bloquea los pasos 3 y 5 en parte)
+## Episodio 1
 
-`guion-episodio-1.md` no se encontró en el repositorio, en sus otras ramas remotas ni en la búsqueda efectuada en Google Drive (una sola página de resultados). Por ello **no se elaboraron**:
+El guion se recibió y se cotejó (`cotejo-episodio-1.md`, `guion-episodio-1-corregido.md`). Queda por decidir:
 
-- `cotejo-episodio-1.md`
-- `guion-episodio-1-corregido.md`
-
-**Lo que se necesita:** subir `guion-episodio-1.md` a la raíz del repositorio, o pegar su texto en la conversación. No se reconstruyó ni se supuso su contenido.
+- La frase «Puede ocurrir entre compañeros» se conservó, aunque es una inferencia y no texto de la ley.
+- El guion corregido anuncia «artículos 4 y 5» para el episodio 2. `plan-serie.md` agrupa del 4 al 7; el plan que usted adjuntó (158 episodios) sí coincide con el guion. Debe elegirse uno.
 
 ## NO VERIFICADO
 
