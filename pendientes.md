@@ -5,7 +5,7 @@
 El guion se recibió y se cotejó (`cotejo-episodio-1.md`, `guion-episodio-1-corregido.md`). Queda por decidir:
 
 - La frase «Puede ocurrir entre compañeros» se conservó, aunque es una inferencia y no texto de la ley.
-- El guion corregido anuncia «artículos 4 y 5» para el episodio 2. `plan-serie.md` agrupa del 4 al 7; el plan que usted adjuntó (158 episodios) sí coincide con el guion. Debe elegirse uno.
+- `plan-serie.md` es ya el plan de 158 episodios, verificado con `scripts/verificar_plan.py`.
 
 ## NO VERIFICADO
 
@@ -18,4 +18,5 @@ El guion se recibió y se cotejó (`cotejo-episodio-1.md`, `guion-episodio-1-cor
 | Redacción anterior del art. 16 en su fuente original de 1970 | El decreto de 2026 solo adiciona párrafos; la afirmación de que el primero no cambió se apoya en ese decreto. |
 | Sentencias, declaratorias de invalidez o reformas posteriores a la consulta del 29-12-2026 | Fuera del alcance de los PDF descargados. |
 | Tablas del art. 513 (orden de lectura de columnas) | La extracción de texto no garantiza la correspondencia entre columnas. |
-| Exactitud de los rótulos temáticos de `plan-serie.md` | Son agrupaciones editoriales basadas en capítulos y en el inicio de cada artículo, no en una lectura íntegra. |
+| Reparto de artículos dentro de las filas de varios episodios de `plan-serie.md` | El plan fija el bloque de artículos, no qué artículos van en cada episodio. |
+| Temas de los episodios 1 a 5 de `plan-serie.md` | Son rótulos editoriales cotejados con el inicio de cada artículo, no texto de la ley. |
